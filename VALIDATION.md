@@ -42,6 +42,14 @@ The target contains `plugins\Windows\APODPlugin.dll` plus the dedicated skin
 files and the generic fallback. The test tool's `MISS` lines are hardcoded
 WorldClock expectations and do not belong to this package.
 
+## x64 client load
+
+The isolated MediaPortal 1.39 x64 client logged:
+
+```text
+PluginManager: '...\plugins\windows\APODPlugin.dll' file version: 1.0.7.0
+```
+
 ## Not yet verified
 
 - Interactive opening of window 3355 in the running x64 client.
