@@ -65,7 +65,7 @@
       <width>220</width>
       <height>52</height>
       <label>Show Text</label>
-      <font>font14</font>
+      <font>font12</font>
       <textureFocus>hover_apod.png</textureFocus>
       <textcolor>ffffffff</textcolor>
     </control>
