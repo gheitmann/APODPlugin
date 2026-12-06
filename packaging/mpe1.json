@@ -1,0 +1,57 @@
+{
+  "name": "APODPlugin",
+  "id": "0f6f2d3a-8b7c-4e1a-9c5d-2a4b6c8e0f17",
+  "version": [1, 0, 7, 0],
+  "author": "gheitmann",
+  "homepage": "https://github.com/gheitmann/APODPlugin",
+  "forum_page": "https://forum.team-mediaportal.com/",
+  "description": "Astronomy Picture of the Day for MediaPortal 1.39, using the official NASA APOD feed.",
+  "release_date": "2026-12-06T00:00:00",
+  "files": [
+    {
+      "local": "dist/APODPlugin.dll",
+      "dest": "%Plugins%\\Windows\\APODPlugin.dll"
+    },
+    {
+      "local": "Skins/DefaultWideHD/APODPlugin.xml",
+      "dest": "%Skin%\\DefaultWideHD\\APODPlugin.xml"
+    },
+    {
+      "local": "Skins/Backdrop/APODPlugin.xml",
+      "dest": "%Skin%\\Backdrop\\APODPlugin.xml"
+    },
+    {
+      "local": "Skins/DefaultWide/APODPlugin.xml",
+      "dest": "%Skin%\\DefaultWide\\APODPlugin.xml"
+    },
+    {
+      "local": "Skins/Default/APODPlugin.xml",
+      "dest": "%Skin%\\Default\\APODPlugin.xml"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/APODPlugin.xml",
+      "dest": "%Skin%\\PureVisionHD 1080\\APODPlugin.xml"
+    },
+    {
+      "local": "Skins/Generic/APODPlugin.xml",
+      "dest": "%Skin%\\[DEFAULT]\\APODPlugin.xml",
+      "type": "GenericSkinFile",
+      "param": "DefaultWideHD,Backdrop,DefaultWide,Default,PureVisionHD 1080",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Generic/Media/APODPlugin_panel.png",
+      "dest": "%Skin%\\[DEFAULT]\\Media\\APODPlugin_panel.png",
+      "type": "GenericSkinFile",
+      "param": "DefaultWideHD,Backdrop,DefaultWide,Default,PureVisionHD 1080",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Generic/Media/hover_apod.png",
+      "dest": "%Skin%\\[DEFAULT]\\Media\\hover_apod.png",
+      "type": "GenericSkinFile",
+      "param": "DefaultWideHD,Backdrop,DefaultWide,Default,PureVisionHD 1080",
+      "update": "NeverOverwrite"
+    }
+  ]
+}
