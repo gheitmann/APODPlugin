@@ -52,7 +52,8 @@ The build writes `dist\APODPlugin-1.0.7.0-AnyCPU.zip` and
 ```
 
 The harness compiles the downloader and fetches the current NASA feed. It
-prints the title, image size and the first part of the explanation.
+prints the title, image size and the first part of the explanation. See
+`VALIDATION.md` for the recorded build, feed and MPE1 install evidence.
 
 ## Version
 
