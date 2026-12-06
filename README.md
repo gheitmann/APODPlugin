@@ -61,6 +61,11 @@ prints the title, image size and the first part of the explanation. See
 - `CompatibleVersion("1.4.0.0")`, `UsesSubsystem("MP.SkinEngine")` and
   `UsesSubsystem("MP.Config")`
 
+## Background
+
+The original investigation is documented in
+[`docs/APOD-PLUGIN-FIX.md`](docs/APOD-PLUGIN-FIX.md).
+
 ## Licence
 
 GNU GPL v3. See `LICENSE` and `NOTICE.md`.
