@@ -29,7 +29,7 @@ https://science.nasa.gov/feed/apod-basic/
 The release page provides an MPE1 (recommended) and a portable ZIP.
 
 1. Close MediaPortal.
-2. Install `APODPlugin-1.0.7.0.mpe1` or copy
+2. Install `APODPlugin-1.0.7.1.mpe1` or copy
    `Plugins\Windows\APODPlugin.dll` to `<MediaPortal>\plugins\windows`.
 3. The MPE1 installs `APODPlugin.xml` into the supported skins and a generic
    fallback into other installed skins.
@@ -42,8 +42,8 @@ The release page provides an MPE1 (recommended) and a portable ZIP.
 ```
 
 Requires Windows, .NET Framework 4.x and an installed MediaPortal 1.39.
-The build writes `dist\APODPlugin-1.0.7.0-AnyCPU.zip` and
-`dist\APODPlugin-1.0.7.0.mpe1` plus SHA256 files.
+The build writes `dist\APODPlugin-1.0.7.1-AnyCPU.zip` and
+`dist\APODPlugin-1.0.7.1.mpe1` plus SHA256 files.
 
 ## Test
 
@@ -58,6 +58,7 @@ prints the title, image size and the first part of the explanation. See
 ## Version
 
 - Plugin assembly: `1.0.7.0`
+- Package: `1.0.7.1` (same plugin binary; fixes the missing MPE1 wizard sections)
 - `CompatibleVersion("1.4.0.0")`, `UsesSubsystem("MP.SkinEngine")` and
   `UsesSubsystem("MP.Config")`
 
