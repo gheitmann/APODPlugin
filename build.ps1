@@ -1,7 +1,7 @@
 param(
     [string]$MediaPortalPath = "C:\Program Files\Team MediaPortal\MediaPortal",
     [string]$Output = "dist",
-    [string]$Version = "1.0.7.1"
+    [string]$Version = "1.0.7.2"
 )
 
 $ErrorActionPreference = "Stop"
@@ -26,6 +26,8 @@ $dll = Join-Path $Output "APODPlugin.dll"
     "/reference:$core" "/reference:$utils" "/reference:$commonUtils" "/reference:$dialogs" `
     /reference:System.dll /reference:System.Core.dll /reference:System.Drawing.dll `
     /reference:System.Windows.Forms.dll /reference:System.Xml.dll /reference:System.Xml.Linq.dll `
+    "/resource:$root\Resources\PluginIcon.png,APODPlugin.PluginIcon.png" `
+    "/resource:$root\Resources\PluginIconDisabled.png,APODPlugin.PluginIconDisabled.png" `
     (Join-Path $source "APODDownloader.cs") `
     (Join-Path $source "APODPlugin.cs") `
     (Join-Path $source "directions.cs") `

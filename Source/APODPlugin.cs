@@ -4,12 +4,14 @@ using System.Linq;
 using System.Text;
 using System.Windows.Forms;
 using MediaPortal.GUI.Library;
+using MediaPortal.Configuration;
 using MediaPortal.Dialogs;
 using System.Drawing;
 using System.Drawing.Drawing2D;
 
 namespace APODPlugin
 {
+    [PluginIcons("APODPlugin.PluginIcon.png", "APODPlugin.PluginIconDisabled.png")]
     public class APODPlugin : GUIWindow, ISetupForm
     {
         [SkinControlAttribute(3)]
