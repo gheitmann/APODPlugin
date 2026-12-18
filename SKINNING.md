@@ -25,9 +25,11 @@ Window ID: **3355**
 
 ## Included layouts
 
-- `Skins\DefaultWideHD\APODPlugin.xml` (primary)
+- `Skins\Titan\APODPlugin.xml` (MediaPortal 1.39 default skin, 1920x1080)
 - `Skins\Backdrop\APODPlugin.xml`
 - `Skins\DefaultWide\APODPlugin.xml`
 - `Skins\Default\APODPlugin.xml`
-- `Skins\PureVisionHD 1080\APODPlugin.xml`
-- `Skins\Generic\APODPlugin.xml` (fallback for all other skins)
+- `Skins\Generic\APODPlugin.xml` (generic fallback)
+
+The stock MediaPortal 1.39 DefaultWideHD skin already ships its own
+`APODPlugin.xml`; the package does not overwrite it.

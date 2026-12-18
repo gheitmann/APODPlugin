@@ -5,13 +5,13 @@
     1,
     0,
     7,
-    2
+    3
   ],
   "author": "gheitmann",
   "homepage": "https://github.com/gheitmann/APODPlugin",
   "forum_page": "https://forum.team-mediaportal.com/",
   "description": "Astronomy Picture of the Day for MediaPortal 1.39, using the official NASA APOD feed.",
-  "release_date": "2026-12-16T00:00:00",
+  "release_date": "2026-12-18T00:00:00",
   "files": [
     {
       "local": "dist/APODPlugin.dll",
@@ -28,6 +28,10 @@
     {
       "local": "Skins/Default/APODPlugin.xml",
       "dest": "%Skin%\\Default\\APODPlugin.xml"
+    },
+    {
+      "local": "Skins/Titan/APODPlugin.xml",
+      "dest": "%Skin%\\Titan\\APODPlugin.xml"
     },
     {
       "local": "Skins/Generic/APODPlugin.xml",
