@@ -4,7 +4,9 @@ Standalone **Astronomy Picture of the Day** window plugin for MediaPortal 1.39.
 The plugin is independent of any skin project. **Titan, the MediaPortal 1.39
 default skin, is the primary bundled layout**; the stock DefaultWideHD skin
 ships its own `APODPlugin.xml`. Backdrop, DefaultWide and Default are included
-as optional layouts, and a generic fallback covers other skins.
+as optional layouts, every other selectable 1.39 skin gets a dedicated
+per-skin layout scaled to its reference resolution, and a generic fallback
+covers additional custom skins.
 
 This repository is based on the open-source
 [Mediaportal-Plugin-Team/APODPlugin](https://github.com/Mediaportal-Plugin-Team/APODPlugin)
@@ -43,8 +45,8 @@ The release page provides an MPE1 (recommended) and a portable ZIP.
 ```
 
 Requires Windows, .NET Framework 4.x and an installed MediaPortal 1.39.
-The build writes `dist\APODPlugin-1.0.7.3-AnyCPU.zip` and
-`dist\APODPlugin-1.0.7.3.mpe1` plus SHA256 files.
+The build writes `dist\APODPlugin-1.0.7.4-AnyCPU.zip` and
+`dist\APODPlugin-1.0.7.4.mpe1` plus SHA256 files.
 
 ## Test
 
@@ -59,7 +61,7 @@ prints the title, image size and the first part of the explanation. See
 ## Version
 
 - Plugin assembly: `1.0.7.3`
-- Package: `1.0.7.1` (same plugin binary; fixes the missing MPE1 wizard sections)
+- Package: `1.0.7.4` (same plugin binary; per-skin layouts for all 26 selectable 1.39 skins)
 - `CompatibleVersion("1.4.0.0")`, `UsesSubsystem("MP.SkinEngine")` and
   `UsesSubsystem("MP.Config")`
 

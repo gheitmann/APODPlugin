@@ -5,13 +5,13 @@
     1,
     0,
     7,
-    3
+    4
   ],
   "author": "gheitmann",
   "homepage": "https://github.com/gheitmann/APODPlugin",
   "forum_page": "https://forum.team-mediaportal.com/",
   "description": "Astronomy Picture of the Day for MediaPortal 1.39, using the official NASA APOD feed.",
-  "release_date": "2026-12-18T00:00:00",
+  "release_date": "2026-12-23T00:00:00",
   "files": [
     {
       "local": "dist/APODPlugin.dll",
@@ -52,6 +52,366 @@
       "dest": "%Skin%\\[DEFAULT]\\Media\\hover_apod.png",
       "type": "GenericSkinFile",
       "param": "Backdrop,DefaultWide,Default",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/APODPlugin.xml",
+      "dest": "%Skin%\\aMPed\\APODPlugin.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media/APODPlugin_panel.png",
+      "dest": "%Skin%\\aMPed\\Media\\APODPlugin_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media/hover_apod.png",
+      "dest": "%Skin%\\aMPed\\Media\\hover_apod.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/APODPlugin.xml",
+      "dest": "%Skin%\\Apollo\\APODPlugin.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media/APODPlugin_panel.png",
+      "dest": "%Skin%\\Apollo\\Media\\APODPlugin_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media/hover_apod.png",
+      "dest": "%Skin%\\Apollo\\Media\\hover_apod.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/APODPlugin.xml",
+      "dest": "%Skin%\\Ares\\APODPlugin.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media/APODPlugin_panel.png",
+      "dest": "%Skin%\\Ares\\Media\\APODPlugin_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media/hover_apod.png",
+      "dest": "%Skin%\\Ares\\Media\\hover_apod.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/APODPlugin.xml",
+      "dest": "%Skin%\\Athena\\APODPlugin.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media/APODPlugin_panel.png",
+      "dest": "%Skin%\\Athena\\Media\\APODPlugin_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media/hover_apod.png",
+      "dest": "%Skin%\\Athena\\Media\\hover_apod.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/APODPlugin.xml",
+      "dest": "%Skin%\\Avallanche\\APODPlugin.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media/APODPlugin_panel.png",
+      "dest": "%Skin%\\Avallanche\\Media\\APODPlugin_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media/hover_apod.png",
+      "dest": "%Skin%\\Avallanche\\Media\\hover_apod.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/APODPlugin.xml",
+      "dest": "%Skin%\\Avalon\\APODPlugin.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media/APODPlugin_panel.png",
+      "dest": "%Skin%\\Avalon\\Media\\APODPlugin_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media/hover_apod.png",
+      "dest": "%Skin%\\Avalon\\Media\\hover_apod.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/APODPlugin.xml",
+      "dest": "%Skin%\\Black & White 1080\\APODPlugin.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media/APODPlugin_panel.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\APODPlugin_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media/hover_apod.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\hover_apod.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/APODPlugin.xml",
+      "dest": "%Skin%\\Black Glass\\APODPlugin.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media/APODPlugin_panel.png",
+      "dest": "%Skin%\\Black Glass\\Media\\APODPlugin_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media/hover_apod.png",
+      "dest": "%Skin%\\Black Glass\\Media\\hover_apod.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/APODPlugin.xml",
+      "dest": "%Skin%\\CLR\\APODPlugin.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media/APODPlugin_panel.png",
+      "dest": "%Skin%\\CLR\\Media\\APODPlugin_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media/hover_apod.png",
+      "dest": "%Skin%\\CLR\\Media\\hover_apod.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/APODPlugin.xml",
+      "dest": "%Skin%\\DefaultWideHD\\APODPlugin.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/Media/APODPlugin_panel.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\APODPlugin_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/Media/hover_apod.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\hover_apod.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/APODPlugin.xml",
+      "dest": "%Skin%\\Fidelity 1.4\\APODPlugin.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media/APODPlugin_panel.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\APODPlugin_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media/hover_apod.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\hover_apod.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/APODPlugin.xml",
+      "dest": "%Skin%\\Frames\\APODPlugin.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media/APODPlugin_panel.png",
+      "dest": "%Skin%\\Frames\\Media\\APODPlugin_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media/hover_apod.png",
+      "dest": "%Skin%\\Frames\\Media\\hover_apod.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/APODPlugin.xml",
+      "dest": "%Skin%\\LCARS\\APODPlugin.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/Media/APODPlugin_panel.png",
+      "dest": "%Skin%\\LCARS\\Media\\APODPlugin_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/Media/hover_apod.png",
+      "dest": "%Skin%\\LCARS\\Media\\hover_apod.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/APODPlugin.xml",
+      "dest": "%Skin%\\Maya\\APODPlugin.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media/APODPlugin_panel.png",
+      "dest": "%Skin%\\Maya\\Media\\APODPlugin_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media/hover_apod.png",
+      "dest": "%Skin%\\Maya\\Media\\hover_apod.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/APODPlugin.xml",
+      "dest": "%Skin%\\MayaHD\\APODPlugin.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media/APODPlugin_panel.png",
+      "dest": "%Skin%\\MayaHD\\Media\\APODPlugin_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media/hover_apod.png",
+      "dest": "%Skin%\\MayaHD\\Media\\hover_apod.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/APODPlugin.xml",
+      "dest": "%Skin%\\mustayaluca\\APODPlugin.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media/APODPlugin_panel.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\APODPlugin_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media/hover_apod.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\hover_apod.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/APODPlugin.xml",
+      "dest": "%Skin%\\PureVisionHD 1080\\APODPlugin.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/Media/APODPlugin_panel.png",
+      "dest": "%Skin%\\PureVisionHD 1080\\Media\\APODPlugin_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/Media/hover_apod.png",
+      "dest": "%Skin%\\PureVisionHD 1080\\Media\\hover_apod.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/APODPlugin.xml",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\APODPlugin.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/Media/APODPlugin_panel.png",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\Media\\APODPlugin_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/Media/hover_apod.png",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\Media\\hover_apod.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/APODPlugin.xml",
+      "dest": "%Skin%\\Reflex\\APODPlugin.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media/APODPlugin_panel.png",
+      "dest": "%Skin%\\Reflex\\Media\\APODPlugin_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media/hover_apod.png",
+      "dest": "%Skin%\\Reflex\\Media\\hover_apod.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/APODPlugin.xml",
+      "dest": "%Skin%\\StreamedMP\\APODPlugin.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media/APODPlugin_panel.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\APODPlugin_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media/hover_apod.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\hover_apod.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/APODPlugin.xml",
+      "dest": "%Skin%\\TITANIUS\\APODPlugin.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media/APODPlugin_panel.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\APODPlugin_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media/hover_apod.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\hover_apod.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/APODPlugin.xml",
+      "dest": "%Skin%\\Xface\\APODPlugin.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media/APODPlugin_panel.png",
+      "dest": "%Skin%\\Xface\\Media\\APODPlugin_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media/hover_apod.png",
+      "dest": "%Skin%\\Xface\\Media\\hover_apod.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/APODPlugin.xml",
+      "dest": "%Skin%\\XFactor\\APODPlugin.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media/APODPlugin_panel.png",
+      "dest": "%Skin%\\XFactor\\Media\\APODPlugin_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media/hover_apod.png",
+      "dest": "%Skin%\\XFactor\\Media\\hover_apod.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/APODPlugin.xml",
+      "dest": "%Skin%\\Xtreme\\APODPlugin.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media/APODPlugin_panel.png",
+      "dest": "%Skin%\\Xtreme\\Media\\APODPlugin_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media/hover_apod.png",
+      "dest": "%Skin%\\Xtreme\\Media\\hover_apod.png",
       "update": "NeverOverwrite"
     }
   ]

@@ -29,7 +29,12 @@ Window ID: **3355**
 - `Skins\Backdrop\APODPlugin.xml`
 - `Skins\DefaultWide\APODPlugin.xml`
 - `Skins\Default\APODPlugin.xml`
-- `Skins\Generic\APODPlugin.xml` (generic fallback)
+- Per-skin layouts for all 26 selectable 1.39 skins (`Skins\<skin>\APODPlugin.xml`),
+  scaled from the generic layout to each skin's reference resolution; stock
+  APOD windows on DefaultWideHD, LCARS and PureVisionHD are never overwritten
+  (`NeverOverwrite`). Regenerate with `python tools/generate_skins.py`.
+- `Skins\Generic\APODPlugin.xml` (generic fallback for other skins)
 
 The stock MediaPortal 1.39 DefaultWideHD skin already ships its own
-`APODPlugin.xml`; the package does not overwrite it.
+`APODPlugin.xml`; the package does not overwrite it. Dedicated per-skin files
+win over the generic fallback because their update option is `AlwaysOverwrite`.

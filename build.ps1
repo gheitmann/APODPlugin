@@ -1,7 +1,7 @@
 param(
     [string]$MediaPortalPath = "C:\Program Files\Team MediaPortal\MediaPortal",
     [string]$Output = "dist",
-    [string]$Version = "1.0.7.3"
+    [string]$Version = "1.0.7.4"
 )
 
 $ErrorActionPreference = "Stop"
