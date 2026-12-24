@@ -19,22 +19,10 @@ Window ID: **3355**
 - The plugin writes a temporary JPEG and assigns it to control 4; no skin
   texture is required for the APOD image itself.
 - The explanation is long; use `textboxscrollup`, not `label` or `textbox`.
-- The included `Skins\Generic\APODPlugin.xml` uses the bundled
-  `APODPlugin_panel.png` and `hover_apod.png`. It is installed with
-  `GenericSkinFile`/`NeverOverwrite`, so dedicated skin files win.
 
-## Included layouts
+## Layouts
 
-- `Skins\Titan\APODPlugin.xml` (MediaPortal 1.39 default skin, 1920x1080)
-- `Skins\Backdrop\APODPlugin.xml`
-- `Skins\DefaultWide\APODPlugin.xml`
-- `Skins\Default\APODPlugin.xml`
-- Per-skin layouts for all 26 selectable 1.39 skins (`Skins\<skin>\APODPlugin.xml`),
-  scaled from the generic layout to each skin's reference resolution; stock
-  APOD windows on DefaultWideHD, LCARS and PureVisionHD are never overwritten
-  (`NeverOverwrite`). Regenerate with `python tools/generate_skins.py`.
-- `Skins\Generic\APODPlugin.xml` (generic fallback for other skins)
-
-The stock MediaPortal 1.39 DefaultWideHD skin already ships its own
-`APODPlugin.xml`; the package does not overwrite it. Dedicated per-skin files
-win over the generic fallback because their update option is `AlwaysOverwrite`.
+The APOD window layouts are maintained by the skin projects, not by this
+plugin repository or its packages. Titan, DefaultWideHD and the other
+maintained MediaPortal 1.39 skins ship `APODPlugin.xml`; third-party skins can
+add their own layout using the control contract above.

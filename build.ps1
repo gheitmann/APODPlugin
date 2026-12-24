@@ -1,7 +1,7 @@
 param(
     [string]$MediaPortalPath = "C:\Program Files\Team MediaPortal\MediaPortal",
     [string]$Output = "dist",
-    [string]$Version = "1.0.7.4"
+    [string]$Version = "1.0.7.5"
 )
 
 $ErrorActionPreference = "Stop"
@@ -41,10 +41,8 @@ if ($assembly.ProcessorArchitecture -ne "MSIL") { throw "Expected AnyCPU/MSIL as
 $stage = Join-Path $Output "package"
 if (Test-Path $stage) { Remove-Item $stage -Recurse -Force }
 New-Item -ItemType Directory -Path (Join-Path $stage "Plugins\Windows") -Force | Out-Null
-New-Item -ItemType Directory -Path (Join-Path $stage "Skins") -Force | Out-Null
 New-Item -ItemType Directory -Path (Join-Path $stage "Source") -Force | Out-Null
 Copy-Item $dll (Join-Path $stage "Plugins\Windows\APODPlugin.dll")
-Copy-Item (Join-Path $root "Skins\*") (Join-Path $stage "Skins") -Recurse -Force
 Copy-Item (Join-Path $root "README.md") (Join-Path $stage "README.md")
 Copy-Item (Join-Path $root "SKINNING.md") (Join-Path $stage "SKINNING.md")
 Copy-Item (Join-Path $root "NOTICE.md") (Join-Path $stage "NOTICE.md")
