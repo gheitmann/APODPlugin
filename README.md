@@ -1,5 +1,13 @@
 # APOD for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://github.com/Mediaportal-Plugin-Team/APODPlugin
+- Original author(s): jmbillings
+- Licence: GNU GPL v3
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Standalone **Astronomy Picture of the Day** window plugin for MediaPortal 1.39.
 The plugin is independent of any skin project; the window layouts live in the
 skin projects. Titan, DefaultWideHD and the other maintained MediaPortal 1.39
